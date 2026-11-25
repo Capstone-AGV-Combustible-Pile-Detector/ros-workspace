@@ -1,7 +1,19 @@
-# an venv
-.venv
+# Python virtualenv (Hailo stack)
+.venv/
 
-# ros2 build
-install
-build
-log
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# colcon build artifacts
+build/
+install/
+log/
+
+# logs (Hailo runtime, etc.)
+*.log
+
+# IDE / editor
+.vscode/
+.idea/

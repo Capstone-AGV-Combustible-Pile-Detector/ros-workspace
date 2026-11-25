@@ -1,1 +1,0 @@
-/home/capstone/ros2_ws/src/robot_bringup/launch/lidar_ld06.launch.py

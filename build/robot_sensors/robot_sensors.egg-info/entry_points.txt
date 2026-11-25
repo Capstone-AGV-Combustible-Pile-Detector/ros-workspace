@@ -1,0 +1,3 @@
+[console_scripts]
+camera_node = robot_sensors.camera_node:main
+target_detector_node = robot_sensors.target_detector_node:main

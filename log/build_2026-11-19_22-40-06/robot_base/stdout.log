@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/robot_base/robot_base.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_base/robot_base.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_base/robot_base.egg-info/entry_points.txt
+writing requirements to ../../build/robot_base/robot_base.egg-info/requires.txt
+writing top-level names to ../../build/robot_base/robot_base.egg-info/top_level.txt
+reading manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+running build
+running build_py
+copying robot_base/robot_base_node.py -> /home/capstone/ros2_ws/build/robot_base/build/lib/robot_base
+running install
+running install_lib
+copying /home/capstone/ros2_ws/build/robot_base/build/lib/robot_base/robot_base_node.py -> /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base
+byte-compiling /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base/robot_base_node.py to robot_base_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base-0.0.1-py3.12.egg-info' (and everything under it)
+Copying ../../build/robot_base/robot_base.egg-info to /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base-0.0.1-py3.12.egg-info
+running install_scripts
+Installing robot_base_node script to /home/capstone/ros2_ws/install/robot_base/lib/robot_base
+writing list of installed files to '/home/capstone/ros2_ws/build/robot_base/install.log'

@@ -1,0 +1,35 @@
+[2.819s] Invoking command in '/home/capstone/ros2_ws/src/robot_sensors': PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/robot_sensors build --build-base /home/capstone/ros2_ws/build/robot_sensors/build install --record /home/capstone/ros2_ws/build/robot_sensors/install.log --single-version-externally-managed
+[3.291s] running egg_info
+[3.323s] writing ../../build/robot_sensors/robot_sensors.egg-info/PKG-INFO
+[3.323s] writing dependency_links to ../../build/robot_sensors/robot_sensors.egg-info/dependency_links.txt
+[3.324s] writing entry points to ../../build/robot_sensors/robot_sensors.egg-info/entry_points.txt
+[3.324s] writing requirements to ../../build/robot_sensors/robot_sensors.egg-info/requires.txt
+[3.324s] writing top-level names to ../../build/robot_sensors/robot_sensors.egg-info/top_level.txt
+[3.387s] reading manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+[3.388s] writing manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+[3.388s] running build
+[3.388s] running build_py
+[3.388s] running install
+[3.388s] /usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+[3.388s] !!
+[3.388s] 
+[3.388s]         ********************************************************************************
+[3.388s]         Please avoid running ``setup.py`` directly.
+[3.388s]         Instead, use pypa/build, pypa/installer or other
+[3.389s]         standards-based tools.
+[3.389s] 
+[3.389s]         See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+[3.389s]         ********************************************************************************
+[3.389s] 
+[3.389s] !!
+[3.389s]   self.initialize_options()
+[3.398s] running install_lib
+[3.434s] running install_data
+[3.462s] running install_egg_info
+[3.493s] removing '/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors-0.0.1-py3.12.egg-info' (and everything under it)
+[3.493s] Copying ../../build/robot_sensors/robot_sensors.egg-info to /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors-0.0.1-py3.12.egg-info
+[3.495s] running install_scripts
+[3.710s] Installing camera_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+[3.710s] Installing target_detector_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+[3.711s] writing list of installed files to '/home/capstone/ros2_ws/build/robot_sensors/install.log'
+[3.987s] Invoked command in '/home/capstone/ros2_ws/src/robot_sensors' returned '0': PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/robot_sensors build --build-base /home/capstone/ros2_ws/build/robot_sensors/build install --record /home/capstone/ros2_ws/build/robot_sensors/install.log --single-version-externally-managed

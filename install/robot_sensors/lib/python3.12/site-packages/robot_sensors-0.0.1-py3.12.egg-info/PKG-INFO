@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: robot-sensors
+Version: 0.0.1
+Summary: USB camera driver and colour-blob target detection
+Maintainer: capstone
+Maintainer-email: capstone@todo.todo
+License: TODO: License declaration

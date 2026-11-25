@@ -1,0 +1,34 @@
+[1.653s] Invoking command in '/home/capstone/ros2_ws/build/robot_sensors': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/capstone/ros2_ws/build/robot_sensors/build
+[2.305s] running develop
+[2.628s] Removing /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot-sensors.egg-link (link to .)
+[2.755s] Invoked command in '/home/capstone/ros2_ws/build/robot_sensors' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/capstone/ros2_ws/build/robot_sensors/build
+[2.756s] Invoking command in '/home/capstone/ros2_ws/src/robot_sensors': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_sensors build --build-base /home/capstone/ros2_ws/build/robot_sensors/build install --record /home/capstone/ros2_ws/build/robot_sensors/install.log --install-scripts $base/lib/robot_sensors --single-version-externally-managed install_data --force
+[3.290s] running egg_info
+[3.319s] writing ../../build/robot_sensors/robot_sensors.egg-info/PKG-INFO
+[3.319s] writing dependency_links to ../../build/robot_sensors/robot_sensors.egg-info/dependency_links.txt
+[3.320s] writing entry points to ../../build/robot_sensors/robot_sensors.egg-info/entry_points.txt
+[3.321s] writing requirements to ../../build/robot_sensors/robot_sensors.egg-info/requires.txt
+[3.321s] writing top-level names to ../../build/robot_sensors/robot_sensors.egg-info/top_level.txt
+[3.380s] reading manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+[3.381s] writing manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+[3.382s] running build
+[3.382s] running build_py
+[3.382s] running install
+[3.393s] running install_lib
+[3.423s] creating /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+[3.423s] copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/camera_node.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+[3.424s] copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/__init__.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+[3.424s] copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/target_detector_node.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+[3.425s] byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/camera_node.py to camera_node.cpython-312.pyc
+[3.430s] byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/__init__.py to __init__.cpython-312.pyc
+[3.430s] byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/target_detector_node.py to target_detector_node.cpython-312.pyc
+[3.432s] running install_data
+[3.432s] copying resource/robot_sensors -> /home/capstone/ros2_ws/install/robot_sensors/share/ament_index/resource_index/packages
+[3.433s] copying package.xml -> /home/capstone/ros2_ws/install/robot_sensors/share/robot_sensors
+[3.433s] running install_egg_info
+[3.464s] Copying ../../build/robot_sensors/robot_sensors.egg-info to /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors-0.0.1-py3.12.egg-info
+[3.465s] running install_scripts
+[3.667s] Installing camera_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+[3.667s] Installing target_detector_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+[3.668s] writing list of installed files to '/home/capstone/ros2_ws/build/robot_sensors/install.log'
+[3.752s] Invoked command in '/home/capstone/ros2_ws/src/robot_sensors' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_sensors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_sensors build --build-base /home/capstone/ros2_ws/build/robot_sensors/build install --record /home/capstone/ros2_ws/build/robot_sensors/install.log --install-scripts $base/lib/robot_sensors --single-version-externally-managed install_data --force

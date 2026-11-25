@@ -1,0 +1,21 @@
+[2.411s] Invoking command in '/home/capstone/ros2_ws/src/robot_control': PYTHONPATH=/home/capstone/ros2_ws/build/robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_control build --build-base /home/capstone/ros2_ws/build/robot_control/build install --record /home/capstone/ros2_ws/build/robot_control/install.log --install-scripts $base/lib/robot_control --single-version-externally-managed install_data
+[2.933s] running egg_info
+[2.965s] writing ../../build/robot_control/robot_control.egg-info/PKG-INFO
+[2.966s] writing dependency_links to ../../build/robot_control/robot_control.egg-info/dependency_links.txt
+[2.969s] writing entry points to ../../build/robot_control/robot_control.egg-info/entry_points.txt
+[2.969s] writing requirements to ../../build/robot_control/robot_control.egg-info/requires.txt
+[2.970s] writing top-level names to ../../build/robot_control/robot_control.egg-info/top_level.txt
+[3.087s] reading manifest file '../../build/robot_control/robot_control.egg-info/SOURCES.txt'
+[3.088s] writing manifest file '../../build/robot_control/robot_control.egg-info/SOURCES.txt'
+[3.089s] running build
+[3.089s] running build_py
+[3.089s] running install
+[3.101s] running install_lib
+[3.136s] running install_data
+[3.139s] running install_egg_info
+[3.186s] removing '/home/capstone/ros2_ws/install/robot_control/lib/python3.12/site-packages/robot_control-0.0.0-py3.12.egg-info' (and everything under it)
+[3.187s] Copying ../../build/robot_control/robot_control.egg-info to /home/capstone/ros2_ws/install/robot_control/lib/python3.12/site-packages/robot_control-0.0.0-py3.12.egg-info
+[3.189s] running install_scripts
+[3.456s] Installing joystick_control script to /home/capstone/ros2_ws/install/robot_control/lib/robot_control
+[3.457s] writing list of installed files to '/home/capstone/ros2_ws/build/robot_control/install.log'
+[3.571s] Invoked command in '/home/capstone/ros2_ws/src/robot_control' returned '0': PYTHONPATH=/home/capstone/ros2_ws/build/robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_control build --build-base /home/capstone/ros2_ws/build/robot_control/build install --record /home/capstone/ros2_ws/build/robot_control/install.log --install-scripts $base/lib/robot_control --single-version-externally-managed install_data

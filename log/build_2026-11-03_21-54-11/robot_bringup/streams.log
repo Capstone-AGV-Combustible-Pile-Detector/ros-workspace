@@ -1,0 +1,54 @@
+[2.594s] Invoking command in '/home/capstone/ros2_ws/build/robot_bringup': PYTHONPATH=/home/capstone/ros2_ws/build/robot_bringup/prefix_override:/home/capstone/ros2_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/robot_bringup/build --no-deps install_data
+[3.086s] running develop
+[3.086s] /usr/lib/python3/dist-packages/setuptools/command/develop.py:40: EasyInstallDeprecationWarning: easy_install command is deprecated.
+[3.086s] !!
+[3.087s] 
+[3.087s]         ********************************************************************************
+[3.087s]         Please avoid running ``setup.py`` and ``easy_install``.
+[3.087s]         Instead, use pypa/build, pypa/installer or other
+[3.087s]         standards-based tools.
+[3.087s] 
+[3.087s]         See https://github.com/pypa/setuptools/issues/917 for details.
+[3.087s]         ********************************************************************************
+[3.087s] 
+[3.087s] !!
+[3.087s]   easy_install.initialize_options(self)
+[3.139s] /usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+[3.139s] !!
+[3.139s] 
+[3.139s]         ********************************************************************************
+[3.139s]         Please avoid running ``setup.py`` directly.
+[3.139s]         Instead, use pypa/build, pypa/installer or other
+[3.139s]         standards-based tools.
+[3.139s] 
+[3.139s]         See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+[3.139s]         ********************************************************************************
+[3.139s] 
+[3.139s] !!
+[3.140s]   self.initialize_options()
+[3.304s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[3.304s]   self.local_index = Environment(self.shadow_path + sys.path)
+[3.352s] running egg_info
+[3.352s] creating robot_bringup.egg-info
+[3.379s] writing robot_bringup.egg-info/PKG-INFO
+[3.380s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[3.381s] writing requirements to robot_bringup.egg-info/requires.txt
+[3.382s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[3.383s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.449s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.451s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.484s] running build_ext
+[3.486s] Creating /home/capstone/ros2_ws/install/robot_bringup/lib/python3.12/site-packages/robot-bringup.egg-link (link to .)
+[3.486s] 
+[3.486s] Installed /home/capstone/ros2_ws/build/robot_bringup
+[3.486s] running install_data
+[3.487s] creating /home/capstone/ros2_ws/install/robot_bringup/share/ament_index
+[3.487s] creating /home/capstone/ros2_ws/install/robot_bringup/share/ament_index/resource_index
+[3.487s] creating /home/capstone/ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[3.487s] copying resource/robot_bringup -> /home/capstone/ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[3.488s] copying package.xml -> /home/capstone/ros2_ws/install/robot_bringup/share/robot_bringup
+[3.488s] creating /home/capstone/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+[3.489s] copying launch/lidar.launch.py -> /home/capstone/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+[3.489s] copying launch/bringup.launch.py -> /home/capstone/ros2_ws/install/robot_bringup/share/robot_bringup/launch
+[3.489s] creating /home/capstone/ros2_ws/install/robot_bringup/share/robot_bringup/config
+[3.709s] Invoked command in '/home/capstone/ros2_ws/build/robot_bringup' returned '0': PYTHONPATH=/home/capstone/ros2_ws/build/robot_bringup/prefix_override:/home/capstone/ros2_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/robot_bringup/build --no-deps install_data

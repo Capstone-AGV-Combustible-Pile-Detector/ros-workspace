@@ -1,0 +1,78 @@
+[0.126s] Invoking command in '/home/capstone/ros2_ws/build/ldlidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake /home/capstone/ros2_ws/src/ldlidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/capstone/ros2_ws/install/ldlidar_ros2
+[0.782s] -- The C compiler identification is GNU 13.3.0
+[1.305s] -- The CXX compiler identification is GNU 13.3.0
+[1.348s] -- Detecting C compiler ABI info
+[1.561s] -- Detecting C compiler ABI info - done
+[1.577s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.578s] -- Detecting C compile features
+[1.580s] -- Detecting C compile features - done
+[1.597s] -- Detecting CXX compiler ABI info
+[1.782s] -- Detecting CXX compiler ABI info - done
+[1.797s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.797s] -- Detecting CXX compile features
+[1.798s] -- Detecting CXX compile features - done
+[1.815s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.088s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.234s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.366s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.494s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.534s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.585s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.636s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.834s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.845s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.069s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.100s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.137s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.323s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[3.458s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.694s] -- operation system is Linux-6.8.0-1065-raspi
+[3.694s] -- current platform: Linux 
+[3.706s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.719s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.719s] -- Configured cppcheck include dirs: /home/capstone/ros2_ws/src/ldlidar_ros2/include;/home/capstone/ros2_ws/src/ldlidar_ros2/sdk/include
+[3.719s] -- Configured cppcheck exclude dirs and/or files: 
+[3.731s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.731s] -- Configured cpplint exclude dirs and/or files: 
+[3.735s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.735s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.739s] -- Added test 'lint_cmake' to check CMake code style
+[3.742s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.754s] -- Added test 'uncrustify' to check C / C++ code style
+[3.754s] -- Configured uncrustify additional arguments: 
+[3.757s] -- Added test 'xmllint' to check XML markup files
+[3.762s] -- Configuring done (3.5s)
+[3.787s] -- Generating done (0.0s)
+[3.790s] -- Build files have been written to: /home/capstone/ros2_ws/build/ldlidar_ros2
+[3.814s] Invoked command in '/home/capstone/ros2_ws/build/ldlidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake /home/capstone/ros2_ws/src/ldlidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/capstone/ros2_ws/install/ldlidar_ros2
+[3.816s] Invoking command in '/home/capstone/ros2_ws/build/ldlidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --build /home/capstone/ros2_ws/build/ldlidar_ros2 -- -j4 -l4
+[3.918s] [ 23%] Building CXX object sdk/CMakeFiles/ldlidar_driver.dir/src/ldlidar_dataprocess.cpp.o
+[3.918s] [ 23%] Building CXX object sdk/CMakeFiles/ldlidar_driver.dir/src/ldlidar_driver.cpp.o
+[3.918s] [ 23%] Building CXX object sdk/CMakeFiles/ldlidar_driver.dir/src/ldlidar_protocol.cpp.o
+[3.918s] [ 30%] Building CXX object sdk/CMakeFiles/ldlidar_driver.dir/src/ldlidar_driver_linux.cpp.o
+[4.051s] [ 38%] Building CXX object sdk/CMakeFiles/ldlidar_driver.dir/src/log_module.cpp.o
+[4.406s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp: In member function ‘void LogModule::InitLock()’:
+[4.407s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp:186:3: error: ‘pthread_mutex_init’ was not declared in this scope; did you mean ‘pthread_mutex_t’?
+[4.407s]   186 |   pthread_mutex_init(&mutex_lock_,NULL);
+[4.407s]       |   ^~~~~~~~~~~~~~~~~~
+[4.407s]       |   pthread_mutex_t
+[4.413s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp: In member function ‘void LogModule::RealseLock()’:
+[4.413s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp:194:9: error: ‘pthread_mutex_unlock’ was not declared in this scope; did you mean ‘pthread_mutex_t’?
+[4.413s]   194 |         pthread_mutex_unlock(&mutex_lock_);
+[4.414s]       |         ^~~~~~~~~~~~~~~~~~~~
+[4.414s]       |         pthread_mutex_t
+[4.421s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp: In member function ‘void LogModule::Lock()’:
+[4.421s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp:202:9: error: ‘pthread_mutex_lock’ was not declared in this scope; did you mean ‘pthread_mutex_t’?
+[4.421s]   202 |         pthread_mutex_lock(&mutex_lock_);
+[4.421s]       |         ^~~~~~~~~~~~~~~~~~
+[4.421s]       |         pthread_mutex_t
+[4.430s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp: In member function ‘void LogModule::UnLock()’:
+[4.430s] /home/capstone/ros2_ws/src/ldlidar_ros2/sdk/src/log_module.cpp:210:9: error: ‘pthread_mutex_unlock’ was not declared in this scope; did you mean ‘pthread_mutex_t’?
+[4.431s]   210 |         pthread_mutex_unlock(&mutex_lock_);
+[4.431s]       |         ^~~~~~~~~~~~~~~~~~~~
+[4.431s]       |         pthread_mutex_t
+[4.529s] gmake[2]: *** [sdk/CMakeFiles/ldlidar_driver.dir/build.make:132: sdk/CMakeFiles/ldlidar_driver.dir/src/log_module.cpp.o] Error 1
+[4.529s] gmake[2]: *** Waiting for unfinished jobs....
+[5.288s] gmake[1]: *** [CMakeFiles/Makefile2:180: sdk/CMakeFiles/ldlidar_driver.dir/all] Error 2
+[5.288s] gmake: *** [Makefile:146: all] Error 2
+[5.291s] Invoked command in '/home/capstone/ros2_ws/build/ldlidar_ros2' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --build /home/capstone/ros2_ws/build/ldlidar_ros2 -- -j4 -l4

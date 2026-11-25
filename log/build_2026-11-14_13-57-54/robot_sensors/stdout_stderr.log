@@ -1,0 +1,75 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/develop.py:40: EasyInstallDeprecationWarning: easy_install command is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` and ``easy_install``.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://github.com/pypa/setuptools/issues/917 for details.
+        ********************************************************************************
+
+!!
+  easy_install.initialize_options(self)
+/usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+  self.local_index = Environment(self.shadow_path + sys.path)
+Removing /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot-sensors.egg-link (link to .)
+running egg_info
+writing ../../build/robot_sensors/robot_sensors.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_sensors/robot_sensors.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_sensors/robot_sensors.egg-info/entry_points.txt
+writing requirements to ../../build/robot_sensors/robot_sensors.egg-info/requires.txt
+writing top-level names to ../../build/robot_sensors/robot_sensors.egg-info/top_level.txt
+reading manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_sensors/robot_sensors.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/capstone/ros2_ws/build/robot_sensors/build
+creating /home/capstone/ros2_ws/build/robot_sensors/build/lib
+creating /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors
+copying robot_sensors/camera_node.py -> /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors
+copying robot_sensors/__init__.py -> /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors
+copying robot_sensors/target_detector_node.py -> /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors
+/usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+running install
+        standards-based tools.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+running install_lib
+creating /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/camera_node.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/__init__.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+copying /home/capstone/ros2_ws/build/robot_sensors/build/lib/robot_sensors/target_detector_node.py -> /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors
+byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/camera_node.py to camera_node.cpython-312.pyc
+byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors/target_detector_node.py to target_detector_node.cpython-312.pyc
+running install_data
+running install_egg_info
+Copying ../../build/robot_sensors/robot_sensors.egg-info to /home/capstone/ros2_ws/install/robot_sensors/lib/python3.12/site-packages/robot_sensors-0.0.1-py3.12.egg-info
+running install_scripts
+Installing camera_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+Installing target_detector_node script to /home/capstone/ros2_ws/install/robot_sensors/lib/robot_sensors
+writing list of installed files to '/home/capstone/ros2_ws/build/robot_sensors/install.log'

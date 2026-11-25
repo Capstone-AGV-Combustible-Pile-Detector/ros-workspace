@@ -1,0 +1,31 @@
+[2.354s] Invoking command in '/home/capstone/ros2_ws/build/robot_base': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/capstone/ros2_ws/build/robot_base/build
+[2.907s] running develop
+[3.249s] Removing /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot-base.egg-link (link to .)
+[3.409s] Invoked command in '/home/capstone/ros2_ws/build/robot_base' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/capstone/ros2_ws/build/robot_base/build
+[3.410s] Invoking command in '/home/capstone/ros2_ws/src/robot_base': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_base build --build-base /home/capstone/ros2_ws/build/robot_base/build install --record /home/capstone/ros2_ws/build/robot_base/install.log --install-scripts $base/lib/robot_base --single-version-externally-managed install_data --force
+[3.917s] running egg_info
+[3.943s] writing ../../build/robot_base/robot_base.egg-info/PKG-INFO
+[3.944s] writing dependency_links to ../../build/robot_base/robot_base.egg-info/dependency_links.txt
+[3.945s] writing entry points to ../../build/robot_base/robot_base.egg-info/entry_points.txt
+[3.947s] writing requirements to ../../build/robot_base/robot_base.egg-info/requires.txt
+[3.947s] writing top-level names to ../../build/robot_base/robot_base.egg-info/top_level.txt
+[4.006s] reading manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+[4.007s] writing manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+[4.007s] running build
+[4.007s] running build_py
+[4.008s] running install
+[4.018s] running install_lib
+[4.048s] creating /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base
+[4.049s] copying /home/capstone/ros2_ws/build/robot_base/build/lib/robot_base/__init__.py -> /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base
+[4.049s] copying /home/capstone/ros2_ws/build/robot_base/build/lib/robot_base/robot_base_node.py -> /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base
+[4.050s] byte-compiling /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base/__init__.py to __init__.cpython-312.pyc
+[4.050s] byte-compiling /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base/robot_base_node.py to robot_base_node.cpython-312.pyc
+[4.053s] running install_data
+[4.053s] copying resource/robot_base -> /home/capstone/ros2_ws/install/robot_base/share/ament_index/resource_index/packages
+[4.054s] copying package.xml -> /home/capstone/ros2_ws/install/robot_base/share/robot_base
+[4.054s] running install_egg_info
+[4.095s] Copying ../../build/robot_base/robot_base.egg-info to /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base-0.0.1-py3.12.egg-info
+[4.095s] running install_scripts
+[4.363s] Installing robot_base_node script to /home/capstone/ros2_ws/install/robot_base/lib/robot_base
+[4.363s] writing list of installed files to '/home/capstone/ros2_ws/build/robot_base/install.log'
+[4.488s] Invoked command in '/home/capstone/ros2_ws/src/robot_base' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_base build --build-base /home/capstone/ros2_ws/build/robot_base/build install --record /home/capstone/ros2_ws/build/robot_base/install.log --install-scripts $base/lib/robot_base --single-version-externally-managed install_data --force

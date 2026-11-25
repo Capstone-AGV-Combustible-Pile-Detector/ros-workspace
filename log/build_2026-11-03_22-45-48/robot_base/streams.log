@@ -1,0 +1,45 @@
+[2.889s] Invoking command in '/home/capstone/ros2_ws/build/robot_base': PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/robot_base/build --no-deps install_data
+[3.425s] running develop
+[3.427s] /usr/lib/python3/dist-packages/setuptools/command/develop.py:40: EasyInstallDeprecationWarning: easy_install command is deprecated.
+[3.427s] !!
+[3.427s] 
+[3.427s]         ********************************************************************************
+[3.427s]         Please avoid running ``setup.py`` and ``easy_install``.
+[3.427s]         Instead, use pypa/build, pypa/installer or other
+[3.428s]         standards-based tools.
+[3.428s] 
+[3.428s]         See https://github.com/pypa/setuptools/issues/917 for details.
+[3.428s]         ********************************************************************************
+[3.428s] 
+[3.428s] !!
+[3.428s]   easy_install.initialize_options(self)
+[3.484s] /usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+[3.485s] !!
+[3.485s] 
+[3.485s]         ********************************************************************************
+[3.485s]         Please avoid running ``setup.py`` directly.
+[3.485s]         Instead, use pypa/build, pypa/installer or other
+[3.485s]         standards-based tools.
+[3.485s] 
+[3.485s]         See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+[3.485s]         ********************************************************************************
+[3.485s] 
+[3.485s] !!
+[3.485s]   self.initialize_options()
+[3.669s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[3.669s]   self.local_index = Environment(self.shadow_path + sys.path)
+[3.721s] running egg_info
+[3.749s] writing robot_base.egg-info/PKG-INFO
+[3.749s] writing dependency_links to robot_base.egg-info/dependency_links.txt
+[3.750s] writing entry points to robot_base.egg-info/entry_points.txt
+[3.750s] writing requirements to robot_base.egg-info/requires.txt
+[3.751s] writing top-level names to robot_base.egg-info/top_level.txt
+[3.811s] reading manifest file 'robot_base.egg-info/SOURCES.txt'
+[3.811s] writing manifest file 'robot_base.egg-info/SOURCES.txt'
+[3.840s] running build_ext
+[3.840s] Creating /home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot-base.egg-link (link to .)
+[3.841s] Installing robot_base_node script to /home/capstone/ros2_ws/install/robot_base/lib/robot_base
+[3.841s] 
+[3.841s] Installed /home/capstone/ros2_ws/build/robot_base
+[3.842s] running install_data
+[4.064s] Invoked command in '/home/capstone/ros2_ws/build/robot_base' returned '0': PYTHONPATH=/home/capstone/ros2_ws/build/robot_base/prefix_override:/home/capstone/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/robot_base/build --no-deps install_data

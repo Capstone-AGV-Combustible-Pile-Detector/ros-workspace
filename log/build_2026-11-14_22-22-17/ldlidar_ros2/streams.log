@@ -1,0 +1,36 @@
+[0.564s] Invoking command in '/home/capstone/ros2_ws/build/ldlidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --build /home/capstone/ros2_ws/build/ldlidar_ros2 -- -j4 -l4
+[1.490s] [ 84%] Built target ldlidar_driver
+[1.491s] [100%] Built target ldlidar_ros2_node
+[1.492s] Invoked command in '/home/capstone/ros2_ws/build/ldlidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --build /home/capstone/ros2_ws/build/ldlidar_ros2 -- -j4 -l4
+[1.986s] Invoking command in '/home/capstone/ros2_ws/build/ldlidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --install /home/capstone/ros2_ws/build/ldlidar_ros2
+[2.008s] -- Install configuration: ""
+[2.009s] -- Execute custom install script
+[2.010s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/lib/ldlidar_ros2/ldlidar_ros2_node
+[2.011s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/ld06.launch.py
+[2.011s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/ld14.launch.py
+[2.011s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/ld14p.launch.py
+[2.011s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/ld19.launch.py
+[2.012s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/viewer_ld06.launch.py
+[2.012s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/viewer_ld14.launch.py
+[2.012s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/viewer_ld14p.launch.py
+[2.013s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//launch/viewer_ld19.launch.py
+[2.013s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//rviz2/ldlidar.rviz
+[2.013s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//scripts/create_udev_rules.sh
+[2.014s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//scripts/delete_udev_rules.sh
+[2.015s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2//scripts/ldlidar.rules
+[2.015s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ament_index/resource_index/package_run_dependencies/ldlidar_ros2
+[2.015s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ament_index/resource_index/parent_prefix_path/ldlidar_ros2
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/environment/ament_prefix_path.sh
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/environment/ament_prefix_path.dsv
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/environment/path.sh
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/environment/path.dsv
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/local_setup.bash
+[2.016s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/local_setup.sh
+[2.017s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/local_setup.zsh
+[2.017s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/local_setup.dsv
+[2.017s] -- Symlinking: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/package.dsv
+[2.045s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ament_index/resource_index/packages/ldlidar_ros2
+[2.046s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/cmake/ldlidar_ros2Config.cmake
+[2.046s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/cmake/ldlidar_ros2Config-version.cmake
+[2.046s] -- Up-to-date symlink: /home/capstone/ros2_ws/install/ldlidar_ros2/share/ldlidar_ros2/package.xml
+[2.052s] Invoked command in '/home/capstone/ros2_ws/build/ldlidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/capstone/ros2_ws/install/robot_sensors:/home/capstone/ros2_ws/install/robot_bringup:/home/capstone/ros2_ws/install/robot_base:/opt/ros/jazzy /usr/bin/cmake --install /home/capstone/ros2_ws/build/ldlidar_ros2

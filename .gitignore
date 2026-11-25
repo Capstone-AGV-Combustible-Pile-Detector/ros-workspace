@@ -1,0 +1,7 @@
+# an venv
+.venv
+
+# ros2 build
+install
+build
+log

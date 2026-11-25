@@ -1,0 +1,2 @@
+[console_scripts]
+joystick_control = robot_control.joystick_control:main

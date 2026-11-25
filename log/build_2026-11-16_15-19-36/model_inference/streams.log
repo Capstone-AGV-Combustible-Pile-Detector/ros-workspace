@@ -1,0 +1,22 @@
+[2.265s] Invoking command in '/home/capstone/ros2_ws/src/model_inference': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/model_inference/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/model_inference build --build-base /home/capstone/ros2_ws/build/model_inference/build install --record /home/capstone/ros2_ws/build/model_inference/install.log --install-scripts $base/lib/model_inference --single-version-externally-managed install_data
+[2.768s] running egg_info
+[2.802s] writing ../../build/model_inference/model_inference.egg-info/PKG-INFO
+[2.802s] writing dependency_links to ../../build/model_inference/model_inference.egg-info/dependency_links.txt
+[2.803s] writing entry points to ../../build/model_inference/model_inference.egg-info/entry_points.txt
+[2.804s] writing requirements to ../../build/model_inference/model_inference.egg-info/requires.txt
+[2.804s] writing top-level names to ../../build/model_inference/model_inference.egg-info/top_level.txt
+[2.872s] reading manifest file '../../build/model_inference/model_inference.egg-info/SOURCES.txt'
+[2.873s] reading manifest template 'MANIFEST.in'
+[2.879s] writing manifest file '../../build/model_inference/model_inference.egg-info/SOURCES.txt'
+[2.883s] running build
+[2.883s] running build_py
+[2.885s] running install
+[2.896s] running install_lib
+[2.932s] running install_data
+[2.933s] running install_egg_info
+[2.968s] removing '/home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages/model_inference-0.0.0-py3.12.egg-info' (and everything under it)
+[2.970s] Copying ../../build/model_inference/model_inference.egg-info to /home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages/model_inference-0.0.0-py3.12.egg-info
+[2.970s] running install_scripts
+[3.195s] Installing run_inference script to /home/capstone/ros2_ws/install/model_inference/lib/model_inference
+[3.198s] writing list of installed files to '/home/capstone/ros2_ws/build/model_inference/install.log'
+[3.362s] Invoked command in '/home/capstone/ros2_ws/src/model_inference' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/model_inference/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/model_inference build --build-base /home/capstone/ros2_ws/build/model_inference/build install --record /home/capstone/ros2_ws/build/model_inference/install.log --install-scripts $base/lib/model_inference --single-version-externally-managed install_data

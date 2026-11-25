@@ -1,0 +1,21 @@
+[3.088s] Invoking command in '/home/capstone/ros2_ws/build/model_inference': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/model_inference/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/model_inference/build --no-deps symlink_data --force
+[3.718s] running develop
+[3.996s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[3.996s]   self.local_index = Environment(self.shadow_path + sys.path)
+[4.057s] running egg_info
+[4.094s] writing model_inference.egg-info/PKG-INFO
+[4.095s] writing dependency_links to model_inference.egg-info/dependency_links.txt
+[4.096s] writing entry points to model_inference.egg-info/entry_points.txt
+[4.097s] writing requirements to model_inference.egg-info/requires.txt
+[4.102s] writing top-level names to model_inference.egg-info/top_level.txt
+[4.165s] reading manifest file 'model_inference.egg-info/SOURCES.txt'
+[4.167s] writing manifest file 'model_inference.egg-info/SOURCES.txt'
+[4.217s] running build_ext
+[4.217s] Creating /home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages/model-inference.egg-link (link to .)
+[4.219s] Installing run_inference script to /home/capstone/ros2_ws/install/model_inference/lib/model_inference
+[4.220s] 
+[4.221s] Installed /home/capstone/ros2_ws/build/model_inference
+[4.221s] running symlink_data
+[4.221s] symbolically linking /home/capstone/ros2_ws/build/model_inference/resource/model_inference -> /home/capstone/ros2_ws/install/model_inference/share/ament_index/resource_index/packages
+[4.221s] symbolically linking /home/capstone/ros2_ws/build/model_inference/package.xml -> /home/capstone/ros2_ws/install/model_inference/share/model_inference
+[4.402s] Invoked command in '/home/capstone/ros2_ws/build/model_inference' returned '0': PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/capstone/ros2_ws/build/model_inference/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/capstone/ros2_ws/install/model_inference/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/capstone/ros2_ws/build/model_inference/build --no-deps symlink_data --force

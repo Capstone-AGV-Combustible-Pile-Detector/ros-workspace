@@ -1,0 +1,2 @@
+hailo_platform
+model_inference

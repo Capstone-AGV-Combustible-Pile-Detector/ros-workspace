@@ -1,0 +1,2 @@
+[console_scripts]
+run_inference = model_inference.run_inference:main

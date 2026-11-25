@@ -1,0 +1,1 @@
+/home/capstone/ros2_ws/build/ldlidar_ros2/ament_cmake_core/ldlidar_ros2Config.cmake

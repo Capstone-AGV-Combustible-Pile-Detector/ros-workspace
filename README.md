@@ -14,7 +14,7 @@ output is published as ROS topics and viewed remotely with the **Foxglove** web 
 | ESP32 motor controller | UART (default `/dev/ttyUSB0`, 115200 baud) | Omnidirectional drive: `vx`, `vy`, `wz` |
 | LD06 2D ToF LiDAR (LDROBOT) | UART (default `/dev/ttyUSB1`, 230400 baud) | ~10 Hz, 12 m range; replaced the older RPLIDAR A1 |
 | UVC camera (e.g. Logitech C270) | USB (`/dev/video*`) | Max 30 fps; MJPG for full rate |
-| Hailo-8 | PCIe (M.2) | Runs YOLOv11n `.hef` models with on-chip NMS |
+| Hailo-8l | PCIe (M.2) | Runs YOLOv11n `.hef` models with on-chip NMS |
 | Joystick (e.g. Xbox controller) | UDP, JSON packets on port **5005** | Sent from a Windows/PC app |
 
 ## Repository layout
